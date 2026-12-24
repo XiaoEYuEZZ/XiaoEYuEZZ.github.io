@@ -40,12 +40,13 @@
   background-size: 400% 400%;
 }
 
-/* 首页视频封面：轻微压暗并保证标题和顶栏可读 */
-#page-header.full_page {
+/* 页面视频封面：轻微压暗并保证标题和顶栏可读 */
+#page-header.full_page,
+#page-header.not-home-page {
   overflow: hidden;
 }
 
-#page-header.full_page #hero-cover-video {
+#page-header #hero-cover-video {
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -57,7 +58,8 @@
   background: #071a2b;
 }
 
-#page-header.full_page::after {
+#page-header.full_page::after,
+#page-header.not-home-page::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -68,8 +70,27 @@
     radial-gradient(ellipse 55% 48% at 50% 43%, rgba(3, 17, 31, 0.58) 0%, rgba(3, 17, 31, 0.28) 55%, transparent 100%);
 }
 
-#page-header.full_page #site-info {
+#page-header.full_page #site-info,
+#page-header.not-home-page #page-site-info {
   z-index: 3;
+}
+
+#page-header.post-bg.has-cover-video #post-top-cover {
+  display: none;
+}
+
+#page-header.post-bg.has-cover-video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(3, 18, 32, 0.94) 0%,
+    rgba(5, 28, 44, 0.83) 48%,
+    rgba(7, 39, 55, 0.48) 100%
+  );
 }
 
 #page-header.full_page #scroll-down {
@@ -86,8 +107,12 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #page-header.full_page #hero-cover-video {
+  #page-header #hero-cover-video {
     display: none !important;
+  }
+
+  #page-header.post-bg.has-cover-video #post-top-cover {
+    display: block;
   }
 }
 
