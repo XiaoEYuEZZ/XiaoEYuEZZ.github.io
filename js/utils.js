@@ -620,7 +620,8 @@ const anzhiyu = {
     };
 
     if ($sayhiEl) {
-      $sayhiEl.innerHTML = getTimeState();
+      const greetings = GLOBAL_CONFIG.authorStatus && GLOBAL_CONFIG.authorStatus.skills;
+      $sayhiEl.innerHTML = greetings && greetings.length ? greetings[0] : getTimeState();
     }
   },
 

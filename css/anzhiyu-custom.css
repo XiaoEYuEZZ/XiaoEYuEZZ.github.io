@@ -34,6 +34,12 @@
   opacity: 0.86;
 }
 
+/* 作者卡片：参考安和鱼博客的蓝紫流动渐变 */
+#aside-content > .card-widget.card-info::before {
+  background: linear-gradient(-25deg, #2145ee, #3159ff, #1d40e8, #3b65ff, #2448ef);
+  background-size: 400% 400%;
+}
+
 /* 首页视频封面：轻微压暗并保证标题和顶栏可读 */
 #page-header.full_page {
   overflow: hidden;
