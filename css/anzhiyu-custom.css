@@ -29,6 +29,75 @@
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.32);
 }
 
+#page-header.full_page .hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+#page-header.full_page .hero-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  color: #f2fcfc;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(4, 24, 39, 0.34);
+  box-shadow: 0 8px 24px rgba(2, 12, 23, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+#page-header.full_page .hero-action i {
+  font-size: 16px;
+  line-height: 1;
+}
+
+#page-header.full_page .hero-action:hover {
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.55);
+  background: rgba(7, 45, 62, 0.62);
+  box-shadow: 0 12px 28px rgba(2, 12, 23, 0.3);
+}
+
+#page-header.full_page .hero-action-primary {
+  color: #042927;
+  border-color: #7ce8d7;
+  background: linear-gradient(135deg, #b8f7e9, #6de2d0);
+  box-shadow: 0 10px 30px rgba(45, 212, 191, 0.25);
+}
+
+#page-header.full_page .hero-action-primary:hover {
+  color: #021f1d;
+  border-color: #d6fff7;
+  background: linear-gradient(135deg, #d5fff6, #8bf0e0);
+}
+
+#page-header.not-home-page #page-site-info::before {
+  content: "LEARNING LOG · AIoT";
+  display: block;
+  margin-bottom: 10px;
+  color: #a9f4ec;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  line-height: 1.4;
+  text-align: center;
+  text-shadow: none;
+}
+
 #page-header.full_page #scroll-down .scroll-down-effects {
   color: #c8f0f0;
   opacity: 0.86;
@@ -118,7 +187,9 @@
 
 /* 浅色模式下的阅读卡片：更柔和的纸面感 */
 html[data-theme="light"] body {
-  background-color: #f2f7fa;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(20, 161, 151, 0.09), transparent 30%),
+    #f2f7fa;
 }
 
 html[data-theme="light"] #recent-posts .recent-post-item,
@@ -129,6 +200,31 @@ html[data-theme="light"] .card-widget {
 
 html[data-theme="light"] .card-widget .item-headline {
   color: #0f766e;
+}
+
+/* 顶栏当前页面提示 */
+#menus .menus_item > a.ui-nav-active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.17);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+#page-header.nav-fixed #menus .menus_item > a.ui-nav-active {
+  color: #fff;
+  background: var(--anzhiyu-main);
+  box-shadow: var(--anzhiyu-shadow-main);
+}
+
+/* 文章卡片的轻微悬浮反馈 */
+@media (hover: hover) and (min-width: 1025px) {
+  #recent-posts > .recent-post-item {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  #recent-posts > .recent-post-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 44px rgba(21, 77, 102, 0.12);
+  }
 }
 
 /* 字体与正文可读性 */
@@ -219,7 +315,7 @@ html[data-theme="light"] #article-container blockquote {
   }
 
   #page-header.full_page #site-info {
-    top: 200px !important;
+    top: 172px !important;
   }
 
   #page-header.full_page #site-title {
@@ -231,6 +327,20 @@ html[data-theme="light"] #article-container blockquote {
     font-size: 10px;
     letter-spacing: 0.22em;
     margin-bottom: 12px;
+  }
+
+  #page-header.full_page .hero-actions {
+    gap: 9px;
+    margin-top: 19px;
+  }
+
+  #page-header.full_page .hero-action {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+
+  #page-header.full_page #site_social_icons {
+    display: none;
   }
 }
 
