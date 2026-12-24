@@ -34,6 +34,57 @@
   opacity: 0.86;
 }
 
+/* 首页视频封面：轻微压暗并保证标题和顶栏可读 */
+#page-header.full_page {
+  overflow: hidden;
+}
+
+#page-header.full_page #hero-cover-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  background: #071a2b;
+}
+
+#page-header.full_page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(3, 17, 31, 0.8) 0%, rgba(3, 17, 31, 0.3) 23%, rgba(3, 17, 31, 0.2) 55%, rgba(3, 17, 31, 0.58) 100%),
+    radial-gradient(ellipse 55% 48% at 50% 43%, rgba(3, 17, 31, 0.58) 0%, rgba(3, 17, 31, 0.28) 55%, transparent 100%);
+}
+
+#page-header.full_page #site-info {
+  z-index: 3;
+}
+
+#page-header.full_page #scroll-down {
+  z-index: 4;
+}
+
+#page-header.full_page #site-title {
+  text-shadow: 0 4px 22px rgba(2, 11, 22, 0.85), 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+
+#page-header.full_page #site-subtitle {
+  color: #e5f7fa;
+  text-shadow: 0 2px 14px rgba(2, 11, 22, 0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #page-header.full_page #hero-cover-video {
+    display: none !important;
+  }
+}
+
 /* 浅色模式下的阅读卡片：更柔和的纸面感 */
 html[data-theme="light"] body {
   background-color: #f2f7fa;
