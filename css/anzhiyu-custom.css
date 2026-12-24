@@ -1,0 +1,146 @@
+/* AIoT 学习手记 · AnZhiYu 个性化补充 */
+
+/* 首页大图的标题排版 */
+#page-header.full_page #site-title {
+  font-size: clamp(2.7rem, 5.2vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.24;
+  text-shadow: 0 10px 36px rgba(0, 0, 0, 0.38);
+}
+
+#page-header.full_page #site-title::before {
+  content: "LEARNING LOG · AIoT";
+  display: block;
+  margin-bottom: 18px;
+  color: #94eee4;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  line-height: 1.4;
+  text-shadow: none;
+}
+
+#page-header.full_page #site-subtitle {
+  color: #d5f2f3;
+  font-size: clamp(1rem, 1.55vw, 1.3rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.32);
+}
+
+#page-header.full_page #scroll-down .scroll-down-effects {
+  color: #c8f0f0;
+  opacity: 0.86;
+}
+
+/* 浅色模式下的阅读卡片：更柔和的纸面感 */
+html[data-theme="light"] body {
+  background-color: #f2f7fa;
+}
+
+html[data-theme="light"] #recent-posts .recent-post-item,
+html[data-theme="light"] .card-widget {
+  border-color: rgba(19, 108, 114, 0.1);
+  box-shadow: 0 10px 34px rgba(19, 71, 93, 0.07);
+}
+
+html[data-theme="light"] .card-widget .item-headline {
+  color: #0f766e;
+}
+
+/* 字体与正文可读性 */
+#article-container {
+  font-size: 16.5px;
+  line-height: 1.92;
+}
+
+#article-container h2 {
+  letter-spacing: 0.01em;
+  color: #123b4d;
+}
+
+/* 文章顶部：保留横幅的芯片与流水灯细节，用渐变保证标题可读 */
+@media screen and (min-width: 769px) {
+  #page-header.post-bg #post-top-cover {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    transform: none;
+    opacity: 1;
+    filter: none;
+    z-index: 0;
+  }
+
+  #page-header.post-bg #post-top-cover::after {
+    display: none;
+  }
+
+  #page-header.post-bg #post-top-bg {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+    animation: none;
+  }
+
+  #page-header.post-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      rgba(3, 18, 32, 0.94) 0%,
+      rgba(5, 28, 44, 0.83) 48%,
+      rgba(7, 39, 55, 0.48) 100%
+    );
+  }
+
+  #page-header.post-bg #post-info {
+    z-index: 3;
+  }
+}
+
+html[data-theme="light"] #article-container blockquote {
+  border-left-color: #14a397;
+  background: #effaf8;
+  color: #2b5c65;
+}
+
+/* 手机端保持清晰、避免大图固定背景拖影 */
+@media screen and (max-width: 768px) {
+  #page-header.full_page {
+    height: 580px !important;
+    background-attachment: scroll !important;
+  }
+
+  #page-header.full_page #site-info {
+    top: 200px !important;
+  }
+
+  #page-header.full_page #site-title {
+    font-size: 2.4rem;
+    letter-spacing: 0.04em;
+  }
+
+  #page-header.full_page #site-title::before {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    margin-bottom: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

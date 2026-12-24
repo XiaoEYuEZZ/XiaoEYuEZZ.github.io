@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-label="AIoT 电路与连接主题横幅">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07172b"/>
+      <stop offset="0.55" stop-color="#0d2e46"/>
+      <stop offset="1" stop-color="#0b6470"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#35e0d0" stop-opacity="0.46"/>
+      <stop offset="0.5" stop-color="#1e8fac" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0b1e35" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.08" cy="0.1" r="0.55">
+      <stop offset="0" stop-color="#4f8cff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0b1e35" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#9bd7ec" stroke-opacity="0.09"/>
+      <circle cx="0" cy="0" r="1.4" fill="#b8f4f0" fill-opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="trace" x1="0" x2="1">
+      <stop offset="0" stop-color="#65f4df" stop-opacity="0.15"/>
+      <stop offset="0.6" stop-color="#65f4df" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffd58a" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="620" fill="url(#bg)"/>
+  <rect width="1600" height="620" fill="url(#grid)"/>
+  <rect width="1600" height="620" fill="url(#glow1)"/>
+  <rect width="1600" height="620" fill="url(#glow2)"/>
+  <g fill="none" stroke="url(#trace)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.66">
+    <path d="M860 500H985L1040 445H1160L1210 395H1330"/>
+    <path d="M930 610V520L970 480V390L920 340V250"/>
+    <path d="M1240 265H1320L1370 215H1480L1540 155H1600"/>
+    <path d="M1120 390L1060 330H980L930 280"/>
+    <path d="M1320 445V505L1375 560H1510"/>
+    <path d="M1400 300H1460L1500 260V200"/>
+    <path d="M1210 150L1160 100H1060"/>
+  </g>
+  <g fill="#65f4df" filter="url(#glow)">
+    <circle cx="985" cy="500" r="5"/>
+    <circle cx="1330" cy="395" r="6"/>
+    <circle cx="920" cy="250" r="4"/>
+    <circle cx="980" cy="330" r="5"/>
+    <circle cx="1480" cy="215" r="4"/>
+    <circle cx="1320" cy="445" r="4"/>
+    <circle cx="1510" cy="560" r="5"/>
+    <circle cx="1400" cy="300" r="4"/>
+    <circle cx="1060" cy="100" r="4"/>
+  </g>
+  <g fill="#ffd58a" filter="url(#glow)">
+    <circle cx="970" cy="480" r="4"/>
+    <circle cx="1160" cy="445" r="5"/>
+    <circle cx="1540" cy="155" r="5"/>
+    <circle cx="1375" cy="560" r="4"/>
+    <circle cx="1500" cy="260" r="4"/>
+  </g>
+  <g transform="translate(1110 155) rotate(-4 180 140)">
+    <rect x="0" y="0" width="360" height="280" rx="40" fill="#0b2337" fill-opacity="0.82" stroke="#7ce9e3" stroke-opacity="0.5" stroke-width="2"/>
+    <g stroke="#86e9e3" stroke-opacity="0.62" stroke-width="3" stroke-linecap="round">
+      <path d="M34-22v38M76-22v38M118-22v38M160-22v38M202-22v38M244-22v38M286-22v38M328-22v38"/>
+      <path d="M34 304v-38M76 304v-38M118 304v-38M160 304v-38M202 304v-38M244 304v-38M286 304v-38M328 304v-38"/>
+      <path d="M-22 38h38M-22 82h38M-22 126h38M-22 170h38M-22 214h38M-22 258h38"/>
+      <path d="M382 38h-38M382 82h-38M382 126h-38M382 170h-38M382 214h-38M382 258h-38"/>
+    </g>
+    <rect x="48" y="48" width="264" height="184" rx="24" fill="#0f3d4d" stroke="#5ddbd3" stroke-opacity="0.5"/>
+    <text x="180" y="162" text-anchor="middle" fill="#a6f5ec"
+      font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700"
+      letter-spacing="2">AIoT</text>
+    <circle cx="180" cy="281" r="6" fill="#ffd58a"/>
+  </g>
+  <g fill="#e4fbff">
+    <circle cx="1460" cy="78" r="2" opacity="0.5"/>
+    <circle cx="1520" cy="110" r="1.5" opacity="0.42"/>
+    <circle cx="865" cy="120" r="1.7" opacity="0.35"/>
+    <circle cx="1010" cy="60" r="1.5" opacity="0.4"/>
+    <circle cx="1570" cy="330" r="1.7" opacity="0.3"/>
+    <circle cx="760" cy="470" r="1.4" opacity="0.3"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="AIoT 小芯片头像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3851"/>
+      <stop offset="0.58" stop-color="#0d747b"/>
+      <stop offset="1" stop-color="#14a291"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#113d52"/>
+      <stop offset="1" stop-color="#071c2d"/>
+    </linearGradient>
+    <filter id="g" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e4ffff" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg)"/>
+  <rect width="320" height="320" fill="url(#grid)"/>
+  <circle cx="270" cy="48" r="100" fill="#62f3e4" opacity="0.12"/>
+  <circle cx="24" cy="296" r="110" fill="#2a5df2" opacity="0.16"/>
+  <g stroke="#a6f6ee" stroke-width="5" stroke-linecap="round" opacity="0.74">
+    <path d="M100 103V83M131 103V83M162 103V83M193 103V83M224 103V83"/>
+    <path d="M100 228v20M131 228v20M162 228v20M193 228v20M224 228v20"/>
+    <path d="M88 130H68M88 160H68M88 190H68M88 220H68"/>
+    <path d="M234 130h20M234 160h20M234 190h20M234 220h20"/>
+  </g>
+  <path d="M164 78V45" stroke="#a6f6ee" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="164" cy="39" r="9" fill="#ffd18b" filter="url(#g)"/>
+  <rect x="84" y="97" width="156" height="136" rx="39" fill="url(#chip)" stroke="#9cf5ed" stroke-width="4"/>
+  <g filter="url(#g)">
+    <circle cx="129" cy="158" r="13" fill="#96fff1"/>
+    <circle cx="199" cy="158" r="13" fill="#96fff1"/>
+  </g>
+  <circle cx="133" cy="154" r="3" fill="#ffffff"/>
+  <circle cx="203" cy="154" r="3" fill="#ffffff"/>
+  <path d="M137 194Q164 217 191 194" fill="none" stroke="#96fff1" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="102" cy="185" r="4" fill="#ffd18b"/>
+</svg>
