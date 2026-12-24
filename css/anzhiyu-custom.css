@@ -171,6 +171,21 @@ html[data-theme="light"] #article-container blockquote {
   color: #2b5c65;
 }
 
+/* 官方关于页：学习轨迹卡片底部的低对比度 AIoT 水印 */
+#about-page .author-content-item.careers {
+  overflow: hidden;
+}
+
+#about-page .author-content-item.careers img {
+  left: 24%;
+  bottom: -26px;
+  width: 88%;
+  height: auto;
+  opacity: 0.17;
+  filter: saturate(0.8);
+  pointer-events: none;
+}
+
 /* 手机端保持清晰、避免大图固定背景拖影 */
 @media screen and (max-width: 768px) {
   #page-header.full_page {

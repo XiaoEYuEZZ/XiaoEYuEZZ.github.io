@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f59e0b"/><stop offset=".55" stop-color="#fb7185"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+  <rect width="360" height="540" fill="url(#g)"/>
+  <rect x="64" y="120" width="232" height="280" rx="26" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M92 188h174M92 238h174M92 288h118" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="255" cy="350" r="32" fill="#fff" fill-opacity=".24"/>
+  <path d="M243 350l9 9 17-20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="486" text-anchor="middle" fill="#fff" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700">学习周记</text>
+</svg>

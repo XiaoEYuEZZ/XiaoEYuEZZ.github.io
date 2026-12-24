@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b0764"/><stop offset="1" stop-color="#7e22ce"/></linearGradient></defs>
+  <rect width="360" height="540" fill="url(#g)"/>
+  <g fill="none" stroke="#e9d5ff" stroke-width="5" stroke-linejoin="round">
+    <rect x="86" y="140" width="188" height="210" rx="20" opacity=".65"/>
+    <path d="M74 202h212v96H74z" opacity=".9"/>
+    <path d="M132 260h96"/>
+  </g>
+  <circle cx="180" cy="128" r="42" fill="#f0abfc" opacity=".36"/>
+  <text x="180" y="414" text-anchor="middle" fill="#f5f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3">ARCHIVE</text>
+  <text x="180" y="454" text-anchor="middle" fill="#e9d5ff" font-family="Microsoft YaHei, sans-serif" font-size="24">全部归档</text>
+</svg>

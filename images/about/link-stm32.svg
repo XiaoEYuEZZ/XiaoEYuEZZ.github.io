@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#041522"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+  <rect width="360" height="540" fill="url(#g)"/>
+  <g fill="none" stroke="#5eead4" stroke-width="3" opacity=".52">
+    <rect x="86" y="102" width="188" height="238" rx="26"/>
+    <path d="M120 68v34M160 68v34M200 68v34M240 68v34M120 340v34M160 340v34M200 340v34M240 340v34M54 140h32M54 190h32M54 240h32M54 290h32M274 140h32M274 190h32M274 240h32M274 290h32"/>
+  </g>
+  <text x="180" y="238" text-anchor="middle" fill="#d5fffa" font-family="Segoe UI, Arial, sans-serif" font-size="55" font-weight="700">STM32</text>
+  <text x="180" y="282" text-anchor="middle" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="3">FLOWING LED</text>
+  <circle cx="104" cy="426" r="13" fill="#ffb38a"/>
+  <circle cx="156" cy="426" r="11" fill="none" stroke="#7ce8df" stroke-width="3"/>
+  <circle cx="204" cy="426" r="11" fill="none" stroke="#7ce8df" stroke-width="3"/>
+  <circle cx="256" cy="426" r="13" fill="none" stroke="#7ce8df" stroke-width="3"/>
+</svg>

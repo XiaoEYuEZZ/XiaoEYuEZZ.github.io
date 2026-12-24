@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+  <rect width="360" height="540" fill="url(#g)"/>
+  <circle cx="285" cy="92" r="105" fill="#67e8f9" opacity=".15"/>
+  <circle cx="54" cy="470" r="135" fill="#a78bfa" opacity=".18"/>
+  <text x="180" y="282" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="182" font-weight="800">A</text>
+  <text x="180" y="360" text-anchor="middle" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3">AnZhiYu</text>
+  <text x="180" y="400" text-anchor="middle" fill="#bfdbfe" font-family="Microsoft YaHei, sans-serif" font-size="24">官方文档</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#083344"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+  <rect width="360" height="540" fill="url(#g)"/>
+  <path d="M180 72l100 58v116l-100 58-100-58V130z" fill="none" stroke="#67e8f9" stroke-width="4" opacity=".48"/>
+  <text x="180" y="260" text-anchor="middle" fill="#cffafe" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="700">Hexo</text>
+  <text x="180" y="320" text-anchor="middle" fill="#a5f3fc" font-family="Microsoft YaHei, sans-serif" font-size="26" letter-spacing="6">中文文档</text>
+  <circle cx="280" cy="430" r="42" fill="#22d3ee" opacity=".24"/>
+  <circle cx="70" cy="108" r="25" fill="#5eead4" opacity=".3"/>
+</svg>
